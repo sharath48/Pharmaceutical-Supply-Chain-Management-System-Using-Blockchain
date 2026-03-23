@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-pharma-bg: #05080A;
+  --color-pharma-card: #0D1216;
+  --color-pharma-border: rgba(255, 255, 255, 0.05);
+  --color-pharma-accent: #00F2C3;
+  --color-pharma-accent-muted: rgba(0, 242, 195, 0.1);
+  --color-pharma-text-muted: #8E9299;
+}
+
+@layer base {
+  body {
+    @apply bg-pharma-bg text-white font-sans antialiased;
+  }
+}
+
+.glass-card {
+  @apply bg-pharma-card border border-pharma-border rounded-xl;
+}
+
+.nav-item-active {
+  @apply bg-pharma-accent-muted text-pharma-accent border-r-2 border-pharma-accent;
+}
+

@@ -1,0 +1,5 @@
+{
+  "name": "PharmaChain",
+  "description": "A blockchain-powered pharmaceutical supply chain management system for tracking drug authenticity, inventory, and shipments.",
+  "requestFramePermissions": []
+}
